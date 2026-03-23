@@ -2,38 +2,71 @@ import React from "react";
 
 const Services = () => {
   // services details
+  // const services = [
+  //   {
+  //     name: "Graphic Design",
+  //     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
+  //     icon: "fas fa-palette",
+  //   },
+  //   {
+  //     name: "Web Design",
+  //     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
+  //     icon: "fas fa-desktop",
+  //   },
+  //   {
+  //     name: "UI/UX Design",
+  //     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
+  //     icon: "fas fa-pencil-ruler",
+  //   },
+  //   {
+  //     name: "App Design & Develop",
+  //     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
+  //     icon: "fas fa-paint-brush",
+  //   },
+  //   {
+  //     name: "Business Analysis",
+  //     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
+  //     icon: "fas fa-chart-area",
+  //   },
+  //   {
+  //     name: "SEO Marketing",
+  //     desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
+  //     icon: "fas fa-bullhorn",
+  //   },
+  // ];
+
   const services = [
-    {
-      name: "Graphic Design",
-      desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
-      icon: "fas fa-palette",
-    },
-    {
-      name: "Web Design",
-      desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
-      icon: "fas fa-desktop",
-    },
-    {
-      name: "UI/UX Design",
-      desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
-      icon: "fas fa-pencil-ruler",
-    },
-    {
-      name: "App Design & Develop",
-      desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
-      icon: "fas fa-paint-brush",
-    },
-    {
-      name: "Business Analysis",
-      desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
-      icon: "fas fa-chart-area",
-    },
-    {
-      name: "SEO Marketing",
-      desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text.",
-      icon: "fas fa-bullhorn",
-    },
-  ];
+  {
+    name: "Financial Strategy & FP&A",
+    desc: "Driving data-informed decisions through rigorous financial planning, forecasting, and analysis to align capital allocation with long-term business objectives.",
+    icon: "fas fa-chart-line",
+  },
+  {
+    name: "M&A & Turnarounds",
+    desc: "Leading acquisitions, integrations, and complex turnarounds — identifying value, managing risk, and executing transitions that unlock sustainable growth.",
+    icon: "fas fa-handshake",
+  },
+  {
+    name: "Capital & Treasury Management",
+    desc: "Optimizing capital structure, liquidity, and funding strategies to ensure financial resilience and fuel operational and strategic growth initiatives.",
+    icon: "fas fa-university",
+  },
+  {
+    name: "Operational Excellence",
+    desc: "Implementing lean systems, scalable infrastructure, and process improvements that reduce friction, cut costs, and position organizations to thrive under complexity.",
+    icon: "fas fa-cogs",
+  },
+  {
+    name: "Board & Investor Relations",
+    desc: "Building trust and transparency with boards, investors, and stakeholders through clear communication, governance, and alignment on value creation priorities.",
+    icon: "fas fa-users",
+  },
+  {
+    name: "ERP & Digital Transformation",
+    desc: "Spearheading ERP, SaaS, and digital initiatives that modernize operations, improve data visibility, and create competitive advantage across the enterprise.",
+    icon: "fas fa-digital-tachograph",
+  },
+];
 
   return (
     <section id="services" className="section bg-light">

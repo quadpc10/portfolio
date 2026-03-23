@@ -16,15 +16,36 @@ const AboutUs = () => {
             <h2 className="text-8 fw-400 mb-3">
               Hi, I'm{" "}
               <span className="fw-700 border-bottom border-3 border-primary">
-                Callum Smith
+                DANE BARATA
               </span>
             </h2>
+            {/* <p className="text-5">
+             I'm a seasoned finance executive, operator, entrepreneur, and investor working 
+             at the intersection of capital, operations, and scalable growth. For over 25 years, 
+             I've held leadership roles across startups, family businesses, mid-sized companies, 
+             Fortune 500 companies, and nonprofit organizations — guiding transformations, 
+             acquisitions, turnarounds, and value creation. I'm drawn to the messy, honest work 
+             of scaling — building infrastructure, systems, and teams that can not only survive 
+             but thrive under complexity. I believe the best returns come from businesses that 
+             are purpose-driven, operationally excellent, and aligned with long-term value creation.
+
+            </p> */}
+            {/* <p className="text-5">
+              Seasoned finance executive, operator, and investor with 25+ years
+              at the intersection of capital, operations, and scalable growth —
+              guiding transformations, acquisitions, and turnarounds across
+              startups, Fortune 500s, and nonprofits. I build infrastructure,
+              systems, and teams that thrive under complexity, driven by the
+              belief that the best returns come from businesses that are
+              purpose-driven and aligned with long-term value creation.
+            </p> */}
+
             <p className="text-5">
-              I'm a designer &amp; developer with a passion for web design. I
-              enjoy developing simple, clean and slick websites that provide
-              real value to the end user. Thousands of clients have procured
-              exceptional results while working with me. Delivering work within
-              time and budget which meets client’s requirements is our moto.
+              Seasoned finance executive, operator, and investor with 25+ years at the intersection
+              of capital, operations, and scalable growth — guiding transformations, acquisitions, and
+              turnarounds across startups, Fortune 500s, and nonprofits. I build infrastructure, systems,
+              and teams that thrive under complexity, driven by the belief that the best returns come from
+              businesses that are purpose-driven and aligned with long-term value creation.
             </p>
           </div>
           <div
@@ -34,7 +55,7 @@ const AboutUs = () => {
             <div className="featured-box style-4">
               <div className="featured-box-icon text-25 fw-500 bg-primary rounded-circle">
                 <span className="wow heartBeat" data-wow-delay="1.3s">
-                  22
+                  25
                 </span>
               </div>
               <h3 className="text-7 wow rubberBand" data-wow-delay="2s">
@@ -46,7 +67,7 @@ const AboutUs = () => {
         <div className="row gy-3 mt-4">
           <div className="col-6 col-lg-3 wow fadeInUp">
             <p className="text-muted fw-500 mb-0">Name:</p>
-            <p className="text-4 text-dark fw-600 mb-0">Callum Smith</p>
+            <p className="text-4 text-dark fw-600 mb-0">Dane Barata</p>
           </div>
           <div className="col-6 col-lg-3 wow fadeInUp" data-wow-delay="0.2s">
             <p className="text-muted fw-500 mb-0">Email:</p>
@@ -62,7 +83,7 @@ const AboutUs = () => {
           </div>
           <div className="col-6 col-lg-3 wow fadeInUp" data-wow-delay="0.4s">
             <p className="text-muted fw-500 mb-0">From:</p>
-            <p className="text-4 text-dark fw-600 mb-0">Los Angeles, USA.</p>
+            <p className="text-4 text-dark fw-600 mb-0">Rancho Palos Verdes, CA</p>
           </div>
         </div>
       </div>
